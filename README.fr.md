@@ -20,7 +20,10 @@ Une petite application bureau rapide pour découper visuellement un fichier PDF 
 
 Les installateurs sont disponibles dans la section [Releases](https://github.com/philippebaque/SplitPDF/releases) :
 
-- **macOS** (Universel Apple Silicon + Intel) : `.dmg`
+- **macOS** (Universel Apple Silicon `arm64` + Intel `x86_64`) : `.dmg` ou via Homebrew :
+  ```bash
+  brew install --cask philippebaque/tap/splitpdf
+  ```
 - **Windows** (x64) : `.zip` portable, `.msi` ou `.exe`
 - **Linux** (x64) : `.AppImage`, `.deb` ou `.rpm`
 

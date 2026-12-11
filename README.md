@@ -20,7 +20,10 @@ A small, fast desktop app to visually split a PDF into thumbnails, pick the exac
 
 Installers are published on the [Releases](https://github.com/philippebaque/SplitPDF/releases) page:
 
-- **macOS** (Universal Apple Silicon + Intel): `.dmg`
+- **macOS** (Universal Apple Silicon `arm64` + Intel `x86_64`): `.dmg` or via Homebrew:
+  ```bash
+  brew install --cask philippebaque/tap/splitpdf
+  ```
 - **Windows** (x64): portable `.zip`, `.msi`, or `.exe`
 - **Linux** (x64): `.AppImage`, `.deb`, or `.rpm`
 

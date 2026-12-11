@@ -14,7 +14,14 @@ Una pequeña aplicación de escritorio para dividir visualmente un PDF en miniat
 
 ## Descargas
 
-Consulta la página [Releases](https://github.com/philippebaque/SplitPDF/releases).
+Los instaladores están disponibles en la página [Releases](https://github.com/philippebaque/SplitPDF/releases):
+
+- **macOS** (Universal Apple Silicon `arm64` + Intel `x86_64`): `.dmg` o mediante Homebrew:
+  ```bash
+  brew install --cask philippebaque/tap/splitpdf
+  ```
+- **Windows** (x64): `.zip` portátil, `.msi` o `.exe`
+- **Linux** (x64): `.AppImage`, `.deb` o `.rpm`
 
 ## Versión y Autor
 
